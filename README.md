@@ -10,7 +10,7 @@ See the [Zephyr Scale API Docs](https://support.smartbear.com/zephyr-scale-serve
 
 # Requirements
 
-The scripts are based on [Node.js](https://nodejs.org/), please make sure you have the latest Node.js LTS version installed.
+The scripts are based on [Node.js](https://nodejs.org/), please make sure you have Node.js 22.22.2 or newer (see `.nvmrc`) and npm 12 (`npm install -g npm@12`) installed.
 
 After forking or cloning the project, go to the root folder and run the following command to install the dependencies:
 
